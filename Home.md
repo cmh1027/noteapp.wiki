@@ -9,8 +9,7 @@ I wanted to decorate the page with css, but I couldn't because it didn't work.<b
 There may be some other methods for using css in javasciprt for React.<br/>
 
 
->GIVE UP! I CAN'T DO! THERE ARE NO INFORMATION ABOUT CONNECTING REACT AND FLASK AT ALL!<br/>
->THIS IS TOO HARSH FOR SOPHOMORE!<br/>
+>GIVE UP! THERE ARE NO INFORMATION ABOUT CONNECTING REACT AND FLASK AT ALL!<br/>
 
 (How it should have done)<br/>
 1.Client sends one of the message among request for table / request for memo / save table / save memo<br/>
