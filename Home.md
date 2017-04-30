@@ -9,7 +9,7 @@ I wanted to decorate the page with css, but I couldn't because it didn't work.<b
 There may be some other methods for using css in javasciprt for React.<br/>
 
 
->GIVE UP! THERE ARE NO INFORMATION ABOUT CONNECTING REACT AND FLASK AT ALL!<br/>
+>I give up. There are no information about how to fix 404 not found.<br/>
 
 (How it should have done)<br/>
 1.Client sends one of the message among request for table / request for memo / save table / save memo<br/>
