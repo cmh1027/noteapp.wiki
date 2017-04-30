@@ -1,6 +1,10 @@
 This Noteapp support Calendar, Table, Memo and configuartion.<br/>
 Among them, configuration are not done because I can't implement sound and password functions.<br/>
 
+> ### hello_world/src/components/Content: React code
+> ### 4_10/app.py : Flask code + sqlite database
+> Other files are remains of practicing
+
 Calendar component are copied from <br/>
 * https://github.com/react-component/calendar<br/>
 
