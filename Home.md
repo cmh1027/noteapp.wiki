@@ -2,4 +2,5 @@
 I decided to make a simple post-it memo application rather than just adding things with cut-paste
 because many components from many repositories are too incompatible to add.
 
-I used react, flask, sqlite3 for assignment.
+I used react, nodejs, sqlite3 for assignment.
+I changed backends from flask to nodejs because there are not many information about flask even though it is written in python
