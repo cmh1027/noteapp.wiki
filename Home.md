@@ -14,4 +14,4 @@ https://github.com/electron/electron/issues/9323
 https://github.com/electron/electron/issues/9324<br>
 
 The issues of electron repository.
-It says that this is the error of elctron itself on windows x64
+It says that this is the error of elctron itself on windows10 x64
