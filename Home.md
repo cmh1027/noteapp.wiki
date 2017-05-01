@@ -7,11 +7,20 @@ I changed backends from flask to nodejs because there are not many information a
 
 I used some boilerplates to make the app but sadly I can't remember repository addresses of them.
 
-I tried to package this app but npm\node_modules\electron-prebuilt\path.txt ENOENT error blocked me to do that.
-I searched this on Google and I supposed that it might be a problem of electron or nodejs itself. Even though I reinstalled it several times, it didn't work.
 
-https://github.com/electron/electron/issues/9323
-https://github.com/electron/electron/issues/9324<br>
+# You need to read this!
+## _Folder : Noteapp_
+Changed prompt sentence in ./dist/bundle.js because electron doesn't support it.<br>
+So if you try to test a log in function, you should try Noteapp(before modification) folder rather than this.<br>
+The code in this folder is only for finalizing electron packaging.
+> reference : https://github.com/electron/electron/issues/472
 
-The issues of electron repository.
-It says that this is the error of elctron itself on windows10 x64
+
+## _Folder : Noteapp(before modification)_ 
+The original code. This has the log-in function and this should be run with "npm start"
+
+## _Folder : note-react-win32-x64_ 
+There is an Electron exe file constructed based on the code in Noteapp folder. (Not -before modiciation- folder!)
+
+## _file : app.asar_
+Asar file based on the code in Noteapp folder. Run this by "electron app.asar"
